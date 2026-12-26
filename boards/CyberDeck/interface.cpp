@@ -406,7 +406,7 @@ void InputHandler(void) {
     // hal_buttons_poll_1(buttonsCfg());
     // hal_buttons_poll_2();             // HAS_2_BUTTONS: takes no cfg
     // hal_buttons_poll_3(buttonsCfg());
-    // hal_buttons_poll_5(buttonsCfg());
+    hal_buttons_poll_5(buttonsCfg());
     // hal_buttons_poll_6(buttonsCfg()); // pass true to also map Prev+Next to Esc
 
     // (B) Encoder -- rotation feeds Next/Prev, pin_sel/pin_esc feed Sel/Esc:
